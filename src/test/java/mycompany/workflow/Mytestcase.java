@@ -30,7 +30,7 @@ WebDriver driver;
     	String actualTitle = driver.getTitle();
     	
     	System.out.println("Malcolm Thomas Developed This test case");
-    	
+    	System.out.print("We added a new functionality");
     	System.out.println("Actual Title was: " + actualTitle);
     	System.out.println("Expected Title is: " + expectedTitle);
     	
